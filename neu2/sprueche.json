@@ -1,0 +1,890 @@
+[
+[
+196,
+"0 – Neu hier. Bitte Geduld.",
+"Kinder:Alter",
+"Kindershirt"
+],
+[
+197,
+"1 – Ich laufe. Alle anderen rennen hinterher.",
+"Kinder:Alter",
+"Kindershirt"
+],
+[
+198,
+"2 – Nein. Meine Antwort auf alles.",
+"Kinder:Alter",
+"Kindershirt"
+],
+[
+199,
+"3 – Warum? Warum? Warum?",
+"Kinder:Alter",
+"Kindershirt"
+],
+[
+200,
+"4 – Ich kann das alleine. Dauert nur.",
+"Kinder:Alter",
+"Kindershirt"
+],
+[
+201,
+"5 – Eine ganze Hand voll.",
+"Kinder:Alter",
+"Kindershirt"
+],
+[
+202,
+"6 – Schulkind. Fragen habe ich trotzdem.",
+"Kinder:Alter",
+"Kindershirt"
+],
+[
+203,
+"7 – Ein Zahn weniger, eine Meinung mehr.",
+"Kinder:Alter",
+"Kindershirt"
+],
+[
+204,
+"8 – Ich weiß das schon. Alles.",
+"Kinder:Alter",
+"Kindershirt"
+],
+[
+205,
+"9 – Fast zweistellig.",
+"Kinder:Alter",
+"Kindershirt"
+],
+[
+206,
+"10 – Endlich zweistellig.",
+"Kinder:Alter",
+"Kindershirt"
+],
+[
+207,
+"11 – Zu alt für Spielzeug. Sagt keiner außer mir.",
+"Kinder:Alter",
+"Kindershirt"
+],
+[
+208,
+"12 – Fast Teenager. Die Augen rollen schon.",
+"Kinder:Alter",
+"Kindershirt"
+],
+[
+209,
+"13 – Teenager. Offiziell peinlich berührt.",
+"Kinder:Alter",
+"Kindershirt"
+],
+[
+210,
+"14 – Ich hab's gehört. Ich reagiere nur nicht.",
+"Kinder:Alter",
+"Kindershirt"
+],
+[
+211,
+"15 – Zimmer aufräumen ist Ansichtssache.",
+"Kinder:Alter",
+"Kindershirt"
+],
+[
+212,
+"16 – Fast erwachsen. Nach eigener Einschätzung.",
+"Kinder:Alter",
+"Kindershirt"
+],
+[
+213,
+"17 – Noch ein Jahr vernünftig sein. Theoretisch.",
+"Kinder:Alter",
+"Kindershirt"
+],
+[
+718,
+"Kleiner Chef. Großer Plan.",
+"Kinder",
+"Kindershirt"
+],
+[
+719,
+"Schlafen ist was für Erwachsene.",
+"Kinder",
+"Kindershirt"
+],
+[
+720,
+"Gemüse? Nein danke.",
+"Kinder",
+"Kindershirt"
+],
+[
+721,
+"Ich bin nicht klein. Ihr seid nur groß.",
+"Kinder",
+"Kindershirt"
+],
+[
+722,
+"Akku voll. Eltern leer.",
+"Kinder",
+"Kindershirt"
+],
+[
+723,
+"Mein Zimmer ist aufgeräumt. Von außen.",
+"Kinder",
+"Kindershirt"
+],
+[
+724,
+"Ich hab Hunger. Schon wieder.",
+"Kinder",
+"Kindershirt"
+],
+[
+725,
+"Matsch ist auch ein Spielplatz.",
+"Kinder",
+"Kindershirt"
+],
+[
+726,
+"Hausaufgaben? Morgen vielleicht.",
+"Kinder",
+"Kindershirt"
+],
+[
+727,
+"Pausenhof-Profi.",
+"Kinder",
+"Kindershirt"
+],
+[
+728,
+"Ich bin nicht faul. Ich halte Winterschlaf.",
+"Hoodie",
+"Hoodie"
+],
+[
+729,
+"Kapuze auf heißt: nicht ansprechen.",
+"Hoodie",
+"Hoodie"
+],
+[
+730,
+"Draußen ist auch nur drinnen ohne Heizung.",
+"Hoodie",
+"Hoodie"
+],
+[
+731,
+"Couch, Decke, Hoodie. Mehr Plan habe ich nicht.",
+"Hoodie",
+"Hoodie"
+],
+[
+732,
+"Gemütlich ist ein Dresscode.",
+"Hoodie",
+"Hoodie"
+],
+[
+733,
+"Ich friere aus Prinzip.",
+"Hoodie",
+"Hoodie"
+],
+[
+734,
+"Sofa-Saison ist ganzjährig.",
+"Hoodie",
+"Hoodie"
+],
+[
+735,
+"Hoodie an. Welt aus.",
+"Hoodie",
+"Hoodie"
+],
+[
+736,
+"Sonntag ist mein Lieblingsgefühl.",
+"Hoodie",
+"Hoodie"
+],
+[
+737,
+"Lieber warm als wichtig.",
+"Hoodie",
+"Hoodie"
+],
+[
+738,
+"Kein Morgenmensch. Kein Abendmensch. Hoodiemensch.",
+"Hoodie",
+"Hoodie"
+],
+[
+739,
+"Kuschelmodus aktiviert.",
+"Hoodie",
+"Hoodie"
+],
+[
+740,
+"Zu warm angezogen gibt es nicht.",
+"Hoodie",
+"Hoodie"
+],
+[
+741,
+"Ich gehe nur kurz zum Briefkasten. So.",
+"Hoodie",
+"Hoodie"
+],
+[
+742,
+"Heute ist ein Kapuzentag.",
+"Hoodie",
+"Hoodie"
+],
+[
+743,
+"Nicht ansprechen. Tasse noch voll.",
+"Tasse",
+"Tasse"
+],
+[
+744,
+"Inhalt: heiß. Ich: noch nicht wach.",
+"Tasse",
+"Tasse"
+],
+[
+745,
+"Mein Tee wird kalt. Wie meine Geduld.",
+"Tasse",
+"Tasse"
+],
+[
+746,
+"Tasse leer heißt Gespräch vorbei.",
+"Tasse",
+"Tasse"
+],
+[
+747,
+"Morgens bin ich nur Deko.",
+"Tasse",
+"Tasse"
+],
+[
+748,
+"Koffeinspiegel unter Mindestmaß.",
+"Tasse",
+"Tasse"
+],
+[
+749,
+"Ich trinke Kaffee, damit andere überleben.",
+"Tasse",
+"Tasse"
+],
+[
+750,
+"Bürotasse. Nicht spülen, nur nachfüllen.",
+"Tasse",
+"Tasse"
+],
+[
+751,
+"Die zweite Tasse ist die ehrliche.",
+"Tasse",
+"Tasse"
+],
+[
+752,
+"Kaffee ist auch eine Meinung.",
+"Tasse",
+"Tasse"
+],
+[
+753,
+"Wer meine Tasse benutzt, hat Urlaub gestrichen.",
+"Tasse",
+"Tasse"
+],
+[
+754,
+"Tee löst keine Probleme. Aber er wartet mit mir.",
+"Tasse",
+"Tasse"
+],
+[
+755,
+"Diese Tasse ist mein liebster Kollege.",
+"Tasse",
+"Tasse"
+],
+[
+756,
+"Diese Tasse hat mehr Meetings überlebt als du.",
+"Tasse",
+"Tasse"
+],
+[
+757,
+"Heute keine Termine. Nur Tassen.",
+"Tasse",
+"Tasse"
+],
+[
+758,
+"Ich wollte nur Brot holen.",
+"Stofftasche",
+"Stofftasche"
+],
+[
+759,
+"Tasche voll. Konto leer.",
+"Stofftasche",
+"Stofftasche"
+],
+[
+760,
+"Pfandflaschen und Hoffnung.",
+"Stofftasche",
+"Stofftasche"
+],
+[
+761,
+"Wiederverwendbar. Wie meine Ausreden.",
+"Stofftasche",
+"Stofftasche"
+],
+[
+762,
+"Hier drin: alles, was ich vergessen habe.",
+"Stofftasche",
+"Stofftasche"
+],
+[
+763,
+"Einkaufsliste verloren. Laune gut.",
+"Stofftasche",
+"Stofftasche"
+],
+[
+764,
+"Nur kurz zum Bäcker. Seit zwei Stunden unterwegs.",
+"Stofftasche",
+"Stofftasche"
+],
+[
+765,
+"Ich trage das. Nicht die Verantwortung.",
+"Stofftasche",
+"Stofftasche"
+],
+[
+766,
+"Plastiktüte in Rente.",
+"Stofftasche",
+"Stofftasche"
+],
+[
+767,
+"Hier ist Platz für Snacks.",
+"Stofftasche",
+"Stofftasche"
+],
+[
+768,
+"Bücher, Brot und Bauchgefühl.",
+"Stofftasche",
+"Stofftasche"
+],
+[
+769,
+"Diese Tasche war schon auf dem Wochenmarkt.",
+"Stofftasche",
+"Stofftasche"
+],
+[
+770,
+"Bitte nicht schütteln. Da sind Eier drin.",
+"Stofftasche",
+"Stofftasche"
+],
+[
+771,
+"Ich hab nur gekauft, was auf dem Zettel stand. Und den Rest.",
+"Stofftasche",
+"Stofftasche"
+],
+[
+772,
+"Leer sieht sie auch gut aus.",
+"Stofftasche",
+"Stofftasche"
+],
+[
+773,
+"Trink mehr Wasser. Sagt die Flasche.",
+"Trinkflasche",
+"Trinkflasche"
+],
+[
+774,
+"Hydriert und trotzdem müde.",
+"Trinkflasche",
+"Trinkflasche"
+],
+[
+775,
+"Wasser ist auch nur Kaffee in langweilig.",
+"Trinkflasche",
+"Trinkflasche"
+],
+[
+776,
+"Schluck für Schluck zum Feierabend.",
+"Trinkflasche",
+"Trinkflasche"
+],
+[
+777,
+"Ich trinke genug. Behauptet die Flasche.",
+"Trinkflasche",
+"Trinkflasche"
+],
+[
+778,
+"Durst ist kein Charakterzug.",
+"Trinkflasche",
+"Trinkflasche"
+],
+[
+779,
+"Wasserpause zählt als Sport.",
+"Trinkflasche",
+"Trinkflasche"
+],
+[
+780,
+"Zwei Liter. Irgendwann.",
+"Trinkflasche",
+"Trinkflasche"
+],
+[
+781,
+"Nachfüllen ist auch Bewegung.",
+"Trinkflasche",
+"Trinkflasche"
+],
+[
+782,
+"Leitungswasser mit Haltung.",
+"Trinkflasche",
+"Trinkflasche"
+],
+[
+783,
+"Ich bin nicht müde. Ich bin nur leise.",
+"Kinder",
+"Kindershirt"
+],
+[
+784,
+"Erst Spielplatz, dann Abendessen.",
+"Kinder",
+"Kindershirt"
+],
+[
+785,
+"Ich teile. Aber nicht heute.",
+"Kinder",
+"Kindershirt"
+],
+[
+786,
+"Bauchweh hilft gegen Schule. Meistens.",
+"Kinder",
+"Kindershirt"
+],
+[
+787,
+"Ich wasche mich. Wenn jemand guckt.",
+"Kinder",
+"Kindershirt"
+],
+[
+788,
+"Ich kann schon bis hundert zählen. Fast.",
+"Kinder",
+"Kindershirt"
+],
+[
+789,
+"Lego liegt da mit Absicht.",
+"Kinder",
+"Kindershirt"
+],
+[
+790,
+"Ich bin der Boss vom Sandkasten.",
+"Kinder",
+"Kindershirt"
+],
+[
+791,
+"Fünf Minuten noch. Dann vielleicht.",
+"Kinder",
+"Kindershirt"
+],
+[
+792,
+"Mein Kuscheltier ist mein Anwalt.",
+"Kinder",
+"Kindershirt"
+],
+[
+793,
+"Ich bin nicht kalt. Ich bin vorbereitet.",
+"Hoodie",
+"Hoodie"
+],
+[
+794,
+"Kapuze auf, Laune wird geladen.",
+"Hoodie",
+"Hoodie"
+],
+[
+795,
+"Heizung aus, Hoodie an. So spart man.",
+"Hoodie",
+"Hoodie"
+],
+[
+796,
+"Dieser Hoodie war schon dreimal beim Einkaufen.",
+"Hoodie",
+"Hoodie"
+],
+[
+797,
+"Pullover-Wetter ist immer.",
+"Hoodie",
+"Hoodie"
+],
+[
+798,
+"Ich verstecke mich nicht. Ich trage Kapuze.",
+"Hoodie",
+"Hoodie"
+],
+[
+799,
+"Abends eine Decke. Tagsüber ein Hoodie.",
+"Hoodie",
+"Hoodie"
+],
+[
+800,
+"Schlafanzug mit Ausgehgenehmigung.",
+"Hoodie",
+"Hoodie"
+],
+[
+801,
+"Zu gemütlich für Pläne.",
+"Hoodie",
+"Hoodie"
+],
+[
+802,
+"Ich habe zwei Zustände: müde und Hoodie.",
+"Hoodie",
+"Hoodie"
+],
+[
+803,
+"Feierabend sieht so aus.",
+"Hoodie",
+"Hoodie"
+],
+[
+804,
+"Draußen nur in Ausnahmefällen.",
+"Hoodie",
+"Hoodie"
+],
+[
+805,
+"Ich wohne in diesem Hoodie.",
+"Hoodie",
+"Hoodie"
+],
+[
+806,
+"Weich, warm, wortkarg.",
+"Hoodie",
+"Hoodie"
+],
+[
+807,
+"Meine Jacke ist ein Hoodie mit Ehrgeiz.",
+"Hoodie",
+"Hoodie"
+],
+[
+808,
+"Erst trinken, dann denken.",
+"Tasse",
+"Tasse"
+],
+[
+809,
+"Nachfüllen ist mein Sport.",
+"Tasse",
+"Tasse"
+],
+[
+810,
+"Kaffee macht nicht wach. Er macht Hoffnung.",
+"Tasse",
+"Tasse"
+],
+[
+811,
+"Achtung: Inhalt hat Vorrang vor Gesprächen.",
+"Tasse",
+"Tasse"
+],
+[
+812,
+"Mit dieser Tasse habe ich nichts gesagt.",
+"Tasse",
+"Tasse"
+],
+[
+813,
+"Teepause ist auch Arbeitszeit.",
+"Tasse",
+"Tasse"
+],
+[
+814,
+"Ich hab nur kurz Wasser aufgesetzt. Vor einer Stunde.",
+"Tasse",
+"Tasse"
+],
+[
+815,
+"Lauwarm ist auch warm.",
+"Tasse",
+"Tasse"
+],
+[
+816,
+"Hier drin ist meine Motivation.",
+"Tasse",
+"Tasse"
+],
+[
+817,
+"Wer zuerst kommt, macht Kaffee.",
+"Tasse",
+"Tasse"
+],
+[
+818,
+"Kaffee schwarz. Laune auch.",
+"Tasse",
+"Tasse"
+],
+[
+819,
+"Ich brauche keine Hilfe. Ich brauche Nachschub.",
+"Tasse",
+"Tasse"
+],
+[
+820,
+"Diese Tasse ist nicht leer. Sie wartet.",
+"Tasse",
+"Tasse"
+],
+[
+821,
+"Am Montag bitte doppelt füllen.",
+"Tasse",
+"Tasse"
+],
+[
+822,
+"Erst schlürfen, dann urteilen.",
+"Tasse",
+"Tasse"
+],
+[
+823,
+"Heute nur das Nötigste. Und Schokolade.",
+"Stofftasche",
+"Stofftasche"
+],
+[
+824,
+"Mein Rucksack hat frei.",
+"Stofftasche",
+"Stofftasche"
+],
+[
+825,
+"Im Zweifel noch eine Tasche.",
+"Stofftasche",
+"Stofftasche"
+],
+[
+826,
+"Tragen ist auch Training.",
+"Stofftasche",
+"Stofftasche"
+],
+[
+827,
+"Hier passt mehr rein als gedacht.",
+"Stofftasche",
+"Stofftasche"
+],
+[
+828,
+"Brötchen holen. Mit Umwegen.",
+"Stofftasche",
+"Stofftasche"
+],
+[
+829,
+"Für alles, was in keine Hosentasche passt.",
+"Stofftasche",
+"Stofftasche"
+],
+[
+830,
+"Diese Tasche weiß zu viel.",
+"Stofftasche",
+"Stofftasche"
+],
+[
+831,
+"Ich kaufe nicht ein. Ich sammle Vorräte.",
+"Stofftasche",
+"Stofftasche"
+],
+[
+832,
+"Unterwegs mit Gepäck und Laune.",
+"Stofftasche",
+"Stofftasche"
+],
+[
+833,
+"Die Tasche ist voll. Der Plan nicht.",
+"Stofftasche",
+"Stofftasche"
+],
+[
+834,
+"Gemüse rein, Ausreden raus.",
+"Stofftasche",
+"Stofftasche"
+],
+[
+835,
+"Markttag ist Feiertag.",
+"Stofftasche",
+"Stofftasche"
+],
+[
+836,
+"Ich bringe immer zu viel mit.",
+"Stofftasche",
+"Stofftasche"
+],
+[
+837,
+"Henkel halten mehr aus als ich.",
+"Stofftasche",
+"Stofftasche"
+],
+[
+838,
+"Schluck. Pause. Schluck.",
+"Trinkflasche",
+"Trinkflasche"
+],
+[
+839,
+"Meine Flasche glaubt an mich.",
+"Trinkflasche",
+"Trinkflasche"
+],
+[
+840,
+"Nicht verdursten ist auch ein Ziel.",
+"Trinkflasche",
+"Trinkflasche"
+],
+[
+841,
+"Wasser marsch. Ich auch irgendwann.",
+"Trinkflasche",
+"Trinkflasche"
+],
+[
+842,
+"Heute schon was getrunken? Außer Kaffee?",
+"Trinkflasche",
+"Trinkflasche"
+],
+[
+843,
+"Halb voll. Ich bin Optimist.",
+"Trinkflasche",
+"Trinkflasche"
+],
+[
+844,
+"Trinken statt jammern.",
+"Trinkflasche",
+"Trinkflasche"
+],
+[
+845,
+"Durstlöscher mit Ansage.",
+"Trinkflasche",
+"Trinkflasche"
+],
+[
+846,
+"Diese Flasche kommt überall mit.",
+"Trinkflasche",
+"Trinkflasche"
+],
+[
+847,
+"Ein Schluck für die Moral.",
+"Trinkflasche",
+"Trinkflasche"
+]
+]
