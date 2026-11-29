@@ -35,24 +35,24 @@
   "id": "K05",
   "slug": "fuchs",
   "kategorie": "Hoodie",
-  "oben": "Schlau?",
-  "unten": "Nein. Nur zu spät dran.",
+  "oben": "Kann nicht reden.",
+  "unten": "Bin schon zu spät.",
   "quelle": "J. W. Audubon, 1845"
  },
  {
   "id": "K06",
   "slug": "hase",
   "kategorie": "Kinder",
-  "oben": "Hasenfuß",
-  "unten": "seit 1502.",
+  "oben": "Ohren auf!",
+  "unten": "Ich hör alles.",
   "quelle": "Albrecht Dürer, 1502"
  },
  {
   "id": "K07",
   "slug": "kaffee",
   "kategorie": "Tasse",
-  "oben": "Zimmerpflanze",
-  "unten": "Die einzige, die mich am Leben hält.",
+  "oben": "Lieblingspflanze.",
+  "unten": "Hält mich am Leben.",
   "quelle": "Coffea arabica"
  },
  {
@@ -91,8 +91,8 @@
   "id": "K12",
   "slug": "faultier",
   "kategorie": "T-Shirt",
-  "oben": "Arbeitstempo:",
-  "unten": "Bestätigt.",
+  "oben": "Nicht faul.",
+  "unten": "Nur im Energiesparmodus.",
   "quelle": "Naturgeschichte Brasiliens, um 1830"
  },
  {
@@ -115,8 +115,8 @@
   "id": "K15",
   "slug": "dino",
   "kategorie": "T-Shirt",
-  "oben": "Wohnungssuche",
-  "unten": "in der Innenstadt.",
+  "oben": "Neugierig",
+  "unten": "seit 150 Millionen Jahren.",
   "quelle": "Camille Flammarion, 1886"
  },
  {
@@ -147,8 +147,8 @@
   "id": "K19",
   "slug": "pinguin",
   "kategorie": "Hoodie",
-  "oben": "Draußen ist es kalt.",
-  "unten": "Ich bleib drin.",
+  "oben": "Watschelmodus",
+  "unten": "bis der Kaffee wirkt.",
   "quelle": "Erebus & Terror, 1844"
  },
  {
@@ -171,8 +171,8 @@
   "id": "K22",
   "slug": "katzen",
   "kategorie": "Hoodie",
-  "oben": "Bin beschäftigt.",
-  "unten": "Mit Nichtstun.",
+  "oben": "Ich hab nur",
+  "unten": "ein paar Katzen.",
   "quelle": "Utagawa Kuniyoshi, um 1850"
  },
  {
@@ -236,7 +236,7 @@
   "slug": "marienkaefer",
   "kategorie": "Kinder",
   "oben": "Glückskäfer",
-  "unten": "gleich vierzehn Stück.",
+  "unten": "Vierzehnmal Glück.",
   "quelle": "Lehrtafel, 1883"
  },
  {
@@ -267,8 +267,8 @@
   "id": "K34",
   "slug": "kakao",
   "kategorie": "Tasse",
-  "oben": "Kakao für Erwachsene",
-  "unten": "heißt Kaffee.",
+  "oben": "Kakao",
+  "unten": "statt Therapie.",
   "quelle": "Köhler's Medizinal-Pflanzen, 1887"
  },
  {
@@ -291,8 +291,8 @@
   "id": "K37",
   "slug": "ingwer",
   "kategorie": "Tasse",
-  "oben": "Scharf",
-  "unten": "erst ab 10 Uhr.",
+  "oben": "Gesund",
+  "unten": "nur aus Versehen.",
   "quelle": "Köhler's Medizinal-Pflanzen, 1887"
  },
  {
@@ -331,8 +331,8 @@
   "id": "K42",
   "slug": "kohl",
   "kategorie": "Stofftasche",
-  "oben": "Das macht den Kohl",
-  "unten": "auch nicht fett.",
+  "oben": "Kopf hoch!",
+  "unten": "Auch wenn er aus Kohl ist.",
   "quelle": "Bufford, um 1880"
  },
  {
@@ -347,8 +347,8 @@
   "id": "K44",
   "slug": "birne",
   "kategorie": "Stofftasche",
-  "oben": "Alles",
-  "unten": "in Birne.",
+  "oben": "Birnenform?",
+  "unten": "Ich nenn das Kurven.",
   "quelle": "Bufford, um 1880"
  },
  {
@@ -379,8 +379,8 @@
   "id": "K48",
   "slug": "gurke",
   "kategorie": "Stofftasche",
-  "oben": "Saure Gurke",
-  "unten": "seit Montag.",
+  "oben": "Stolzes Mitglied",
+  "unten": "der Gurkentruppe.",
   "quelle": "Botanische Tafel, 19. Jh."
  },
  {
@@ -403,8 +403,8 @@
   "id": "K51",
   "slug": "minze",
   "kategorie": "Trinkflasche",
-  "oben": "Frisch",
-  "unten": "wie nie.",
+  "oben": "Frisch bleiben.",
+  "unten": "Auch montags.",
   "quelle": "Köhler's Medizinal-Pflanzen, 1887"
  },
  {
@@ -476,7 +476,7 @@
   "slug": "krake_sw",
   "kategorie": "Trinkflasche",
   "oben": "Acht Arme.",
-  "unten": "Eine Flasche. Reicht.",
+  "unten": "Und alle haben Durst.",
   "quelle": "Verrill, 1882"
  }
 ]
