@@ -1,0 +1,482 @@
+[
+ {
+  "id": "K01",
+  "slug": "nashorn",
+  "kategorie": "T-Shirt",
+  "oben": "Nicht dick.",
+  "unten": "Nur gut gepanzert.",
+  "quelle": "Albrecht Dürer, 1515"
+ },
+ {
+  "id": "K02",
+  "slug": "welle",
+  "kategorie": "T-Shirt",
+  "oben": "Montag",
+  "unten": "kommt auf mich zu.",
+  "quelle": "Hokusai, um 1831"
+ },
+ {
+  "id": "K03",
+  "slug": "qualle",
+  "kategorie": "T-Shirt",
+  "oben": "Kein Rückgrat.",
+  "unten": "Aber Stil.",
+  "quelle": "Ernst Haeckel, 1904"
+ },
+ {
+  "id": "K04",
+  "slug": "eule",
+  "kategorie": "Hoodie",
+  "oben": "Nachteulen",
+  "unten": "Vor 10 Uhr nicht ansprechen.",
+  "quelle": "J. J. Audubon, um 1830"
+ },
+ {
+  "id": "K05",
+  "slug": "fuchs",
+  "kategorie": "Hoodie",
+  "oben": "Schlau?",
+  "unten": "Nein. Nur zu spät dran.",
+  "quelle": "J. W. Audubon, 1845"
+ },
+ {
+  "id": "K06",
+  "slug": "hase",
+  "kategorie": "Kinder",
+  "oben": "Hasenfuß",
+  "unten": "seit 1502.",
+  "quelle": "Albrecht Dürer, 1502"
+ },
+ {
+  "id": "K07",
+  "slug": "kaffee",
+  "kategorie": "Tasse",
+  "oben": "Zimmerpflanze",
+  "unten": "Die einzige, die mich am Leben hält.",
+  "quelle": "Coffea arabica"
+ },
+ {
+  "id": "K08",
+  "slug": "zitrone",
+  "kategorie": "Stofftasche",
+  "oben": "Sauer",
+  "unten": "macht lustig. Angeblich.",
+  "quelle": "Citrus × limon"
+ },
+ {
+  "id": "K09",
+  "slug": "schwein",
+  "kategorie": "T-Shirt",
+  "oben": "Sauwetter?",
+  "unten": "Mir doch egal.",
+  "quelle": "Lithografie, um 1870"
+ },
+ {
+  "id": "K10",
+  "slug": "mops",
+  "kategorie": "T-Shirt",
+  "oben": "Faltenfrei?",
+  "unten": "War ich noch nie.",
+  "quelle": "Henry B. Chalon, 1802"
+ },
+ {
+  "id": "K11",
+  "slug": "waschbaer",
+  "kategorie": "T-Shirt",
+  "oben": "Nachtschicht",
+  "unten": "am Kühlschrank.",
+  "quelle": "J. W. Audubon, 1845"
+ },
+ {
+  "id": "K12",
+  "slug": "faultier",
+  "kategorie": "T-Shirt",
+  "oben": "Arbeitstempo:",
+  "unten": "Bestätigt.",
+  "quelle": "Naturgeschichte Brasiliens, um 1830"
+ },
+ {
+  "id": "K13",
+  "slug": "krake",
+  "kategorie": "T-Shirt",
+  "oben": "Multitasking?",
+  "unten": "Acht Arme. Bringt trotzdem nix.",
+  "quelle": "Vérany, 1851"
+ },
+ {
+  "id": "K14",
+  "slug": "dodo",
+  "kategorie": "T-Shirt",
+  "oben": "Ausgestorben.",
+  "unten": "Wie meine Motivation.",
+  "quelle": "Penny Magazine, 1833"
+ },
+ {
+  "id": "K15",
+  "slug": "dino",
+  "kategorie": "T-Shirt",
+  "oben": "Wohnungssuche",
+  "unten": "in der Innenstadt.",
+  "quelle": "Camille Flammarion, 1886"
+ },
+ {
+  "id": "K16",
+  "slug": "baer",
+  "kategorie": "Hoodie",
+  "oben": "Winterschlaf",
+  "unten": "ab Oktober. Bis April.",
+  "quelle": "J. J. Audubon, 1845"
+ },
+ {
+  "id": "K17",
+  "slug": "mond",
+  "kategorie": "Hoodie",
+  "oben": "Ich bin dann mal",
+  "unten": "auf dem Mond.",
+  "quelle": "Étienne Trouvelot, 1874"
+ },
+ {
+  "id": "K18",
+  "slug": "wolf",
+  "kategorie": "Hoodie",
+  "oben": "Einsamer Wolf.",
+  "unten": "Sozialakku leer.",
+  "quelle": "J. J. Audubon, 1845"
+ },
+ {
+  "id": "K19",
+  "slug": "pinguin",
+  "kategorie": "Hoodie",
+  "oben": "Draußen ist es kalt.",
+  "unten": "Ich bleib drin.",
+  "quelle": "Erebus & Terror, 1844"
+ },
+ {
+  "id": "K20",
+  "slug": "murmeltier",
+  "kategorie": "Hoodie",
+  "oben": "Weckt mich",
+  "unten": "im Frühling.",
+  "quelle": "J. J. Audubon, 1845"
+ },
+ {
+  "id": "K21",
+  "slug": "igel",
+  "kategorie": "Hoodie",
+  "oben": "Bitte Abstand",
+  "unten": "halten. Danke.",
+  "quelle": "Cuvier, um 1840"
+ },
+ {
+  "id": "K22",
+  "slug": "katzen",
+  "kategorie": "Hoodie",
+  "oben": "Bin beschäftigt.",
+  "unten": "Mit Nichtstun.",
+  "quelle": "Utagawa Kuniyoshi, um 1850"
+ },
+ {
+  "id": "K23",
+  "slug": "schnecke",
+  "kategorie": "Hoodie",
+  "oben": "Bin unterwegs.",
+  "unten": "Irgendwann bin ich da.",
+  "quelle": "Lovell, 1867"
+ },
+ {
+  "id": "K24",
+  "slug": "elefant",
+  "kategorie": "Kinder",
+  "oben": "Ich vergesse nichts.",
+  "unten": "Außer Hausaufgaben.",
+  "quelle": "Bilderbogen, 19. Jh."
+ },
+ {
+  "id": "K25",
+  "slug": "giraffe",
+  "kategorie": "Kinder",
+  "oben": "Den Überblick",
+  "unten": "hab ich.",
+  "quelle": "Bilderbogen, 19. Jh."
+ },
+ {
+  "id": "K26",
+  "slug": "igel_b",
+  "kategorie": "Kinder",
+  "oben": "Klein,",
+  "unten": "aber stachelig.",
+  "quelle": "Radierung, 19. Jh."
+ },
+ {
+  "id": "K27",
+  "slug": "papagei",
+  "kategorie": "Kinder",
+  "oben": "Ich sag das",
+  "unten": "jetzt nochmal.",
+  "quelle": "J. J. Audubon, um 1830"
+ },
+ {
+  "id": "K28",
+  "slug": "eisbaer",
+  "kategorie": "Kinder",
+  "oben": "Bleib",
+  "unten": "cool.",
+  "quelle": "Bilderbogen, 19. Jh."
+ },
+ {
+  "id": "K29",
+  "slug": "ente",
+  "kategorie": "Kinder",
+  "oben": "Quak.",
+  "unten": "Mehr sag ich nicht.",
+  "quelle": "J. J. Audubon, um 1835"
+ },
+ {
+  "id": "K30",
+  "slug": "marienkaefer",
+  "kategorie": "Kinder",
+  "oben": "Glückskäfer",
+  "unten": "gleich vierzehn Stück.",
+  "quelle": "Lehrtafel, 1883"
+ },
+ {
+  "id": "K31",
+  "slug": "frosch",
+  "kategorie": "Kinder",
+  "oben": "Hüpf",
+  "unten": "mal vorbei.",
+  "quelle": "Ernst Haeckel, 1904"
+ },
+ {
+  "id": "K32",
+  "slug": "schildkroete",
+  "kategorie": "Kinder",
+  "oben": "Langsam",
+  "unten": "aber sicher.",
+  "quelle": "Ernst Haeckel, 1904"
+ },
+ {
+  "id": "K33",
+  "slug": "tee",
+  "kategorie": "Tasse",
+  "oben": "Abwarten",
+  "unten": "und Tee trinken.",
+  "quelle": "Köhler's Medizinal-Pflanzen, 1887"
+ },
+ {
+  "id": "K34",
+  "slug": "kakao",
+  "kategorie": "Tasse",
+  "oben": "Kakao für Erwachsene",
+  "unten": "heißt Kaffee.",
+  "quelle": "Köhler's Medizinal-Pflanzen, 1887"
+ },
+ {
+  "id": "K35",
+  "slug": "zimt",
+  "kategorie": "Tasse",
+  "oben": "Zimtzicke",
+  "unten": "vor dem ersten Kaffee.",
+  "quelle": "Köhler's Medizinal-Pflanzen, 1887"
+ },
+ {
+  "id": "K36",
+  "slug": "kamille",
+  "kategorie": "Tasse",
+  "oben": "Gelassen.",
+  "unten": "Mit sehr viel Mühe.",
+  "quelle": "Köhler's Medizinal-Pflanzen, 1887"
+ },
+ {
+  "id": "K37",
+  "slug": "ingwer",
+  "kategorie": "Tasse",
+  "oben": "Scharf",
+  "unten": "erst ab 10 Uhr.",
+  "quelle": "Köhler's Medizinal-Pflanzen, 1887"
+ },
+ {
+  "id": "K38",
+  "slug": "mohn",
+  "kategorie": "Tasse",
+  "oben": "Müde?",
+  "unten": "Seit ungefähr 2009.",
+  "quelle": "Köhler's Medizinal-Pflanzen, 1887"
+ },
+ {
+  "id": "K39",
+  "slug": "vanille",
+  "kategorie": "Tasse",
+  "oben": "Langweilig?",
+  "unten": "Nein. Klassiker.",
+  "quelle": "Köhler's Medizinal-Pflanzen, 1887"
+ },
+ {
+  "id": "K40",
+  "slug": "zucker",
+  "kategorie": "Tasse",
+  "oben": "Ohne Zucker",
+  "unten": "bin ich unausstehlich.",
+  "quelle": "Köhler's Medizinal-Pflanzen, 1887"
+ },
+ {
+  "id": "K41",
+  "slug": "lavendel",
+  "kategorie": "Tasse",
+  "oben": "Entspannt",
+  "unten": "bis zur ersten Mail.",
+  "quelle": "Köhler's Medizinal-Pflanzen, 1887"
+ },
+ {
+  "id": "K42",
+  "slug": "kohl",
+  "kategorie": "Stofftasche",
+  "oben": "Das macht den Kohl",
+  "unten": "auch nicht fett.",
+  "quelle": "Bufford, um 1880"
+ },
+ {
+  "id": "K43",
+  "slug": "apfel",
+  "kategorie": "Stofftasche",
+  "oben": "Einer am Tag.",
+  "unten": "Plus Schokolade.",
+  "quelle": "Bufford, um 1880"
+ },
+ {
+  "id": "K44",
+  "slug": "birne",
+  "kategorie": "Stofftasche",
+  "oben": "Alles",
+  "unten": "in Birne.",
+  "quelle": "Bufford, um 1880"
+ },
+ {
+  "id": "K45",
+  "slug": "kartoffel",
+  "kategorie": "Stofftasche",
+  "oben": "Couch-Potato",
+  "unten": "heute im Außendienst.",
+  "quelle": "Bufford, um 1880"
+ },
+ {
+  "id": "K46",
+  "slug": "knoblauch",
+  "kategorie": "Stofftasche",
+  "oben": "Abstand",
+  "unten": "garantiert.",
+  "quelle": "Botanische Tafel, 19. Jh."
+ },
+ {
+  "id": "K47",
+  "slug": "ruebe",
+  "kategorie": "Stofftasche",
+  "oben": "Kraut und Rüben.",
+  "unten": "So sieht meine Tasche aus.",
+  "quelle": "Vilmorin, 1904"
+ },
+ {
+  "id": "K48",
+  "slug": "gurke",
+  "kategorie": "Stofftasche",
+  "oben": "Saure Gurke",
+  "unten": "seit Montag.",
+  "quelle": "Botanische Tafel, 19. Jh."
+ },
+ {
+  "id": "K49",
+  "slug": "erdbeere",
+  "kategorie": "Stofftasche",
+  "oben": "Beerenstark",
+  "unten": "beim Einkaufen.",
+  "quelle": "American Flora, 1855"
+ },
+ {
+  "id": "K50",
+  "slug": "hahn",
+  "kategorie": "Stofftasche",
+  "oben": "Hahn im Korb.",
+  "unten": "Leider nur im Stall.",
+  "quelle": "Geflügeltafel, 1898"
+ },
+ {
+  "id": "K51",
+  "slug": "minze",
+  "kategorie": "Trinkflasche",
+  "oben": "Frisch",
+  "unten": "wie nie.",
+  "quelle": "Köhler's Medizinal-Pflanzen, 1887"
+ },
+ {
+  "id": "K52",
+  "slug": "fisch",
+  "kategorie": "Trinkflasche",
+  "oben": "Trinken",
+  "unten": "wie ein Fisch. Wasser!",
+  "quelle": "Samuel Kilbourne, 1878"
+ },
+ {
+  "id": "K53",
+  "slug": "wal",
+  "kategorie": "Trinkflasche",
+  "oben": "Ich trinke",
+  "unten": "wie ein Wal.",
+  "quelle": "Naturgeschichte, um 1890"
+ },
+ {
+  "id": "K54",
+  "slug": "kaktus",
+  "kategorie": "Trinkflasche",
+  "oben": "Durst?",
+  "unten": "Kenn ich nicht.",
+  "quelle": "Edwards's Botanical Register"
+ },
+ {
+  "id": "K55",
+  "slug": "seepferd",
+  "kategorie": "Trinkflasche",
+  "oben": "Hydriert",
+  "unten": "und stolz drauf.",
+  "quelle": "Naturgeschichte, um 1790"
+ },
+ {
+  "id": "K56",
+  "slug": "flamingo",
+  "kategorie": "Trinkflasche",
+  "oben": "Auf einem Bein",
+  "unten": "trinkt sich's besser.",
+  "quelle": "J. J. Audubon, 1838"
+ },
+ {
+  "id": "K57",
+  "slug": "melone",
+  "kategorie": "Trinkflasche",
+  "oben": "Zu 92 % Wasser.",
+  "unten": "Ich arbeite dran.",
+  "quelle": "Medical Botany, 1830"
+ },
+ {
+  "id": "K58",
+  "slug": "kamel",
+  "kategorie": "Trinkflasche",
+  "oben": "Ich könnte auch ohne.",
+  "unten": "Will aber nicht.",
+  "quelle": "Bilderbogen, 19. Jh."
+ },
+ {
+  "id": "K59",
+  "slug": "fuji",
+  "kategorie": "Trinkflasche",
+  "oben": "Gipfel erreicht.",
+  "unten": "Jetzt erstmal trinken.",
+  "quelle": "Hokusai, um 1831"
+ },
+ {
+  "id": "K60",
+  "slug": "krake_sw",
+  "kategorie": "Trinkflasche",
+  "oben": "Acht Arme.",
+  "unten": "Eine Flasche. Reicht.",
+  "quelle": "Verrill, 1882"
+ }
+]
