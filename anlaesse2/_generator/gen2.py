@@ -194,10 +194,18 @@ def L_blase(s, c):
     bx, bw_ = X0 + 120, W - 240; pad = 220
     o, yy, size = block('archivo', s['bubble'], y + pad, tc, maxw=bw_ - 2 * pad, maxsize=520, maxlines=4, align='center', x=bx + pad)
     bh = yy - y + pad
-    out.append(f'<path d="M{bx+700} {y+bh-40:.0f} L{bx+620} {y+bh+380:.0f} L{bx+1150} {y+bh-40:.0f}Z" fill="{ac}"/>')
-    out.append(rect(bx, y, bw_, bh, ac, 160))
-    out.append(rect(bx + 50, y + 50, bw_ - 100, bh - 100, bg, 120))
-    out.append(f'<path d="M{bx+745} {y+bh-60:.0f} L{bx+680} {y+bh+250:.0f} L{bx+1060} {y+bh-60:.0f}Z" fill="{bg}"/>')
+    if bg == '#141414':
+        # dunkle Shirts: nur Umriss, Innen bleibt Shirtfarbe (kein Schwarz, das beim Druck auf dunklen Shirts wegfallen kann)
+        sw = 60; r = 140; x0, y0, x1, y1 = bx + sw/2, y + sw/2, bx + bw_ - sw/2, y + bh - sw/2
+        tl, tr, tip = bx + 745, bx + 1060, (bx + 650, y + bh + 300)
+        d = (f'M{tl:.0f} {y1:.0f} L{x0+r:.0f} {y1:.0f} Q{x0:.0f} {y1:.0f} {x0:.0f} {y1-r:.0f} L{x0:.0f} {y0+r:.0f} Q{x0:.0f} {y0:.0f} {x0+r:.0f} {y0:.0f} '
+             f'L{x1-r:.0f} {y0:.0f} Q{x1:.0f} {y0:.0f} {x1:.0f} {y0+r:.0f} L{x1:.0f} {y1-r:.0f} Q{x1:.0f} {y1:.0f} {x1-r:.0f} {y1:.0f} L{tr:.0f} {y1:.0f} L{tip[0]:.0f} {tip[1]:.0f} Z')
+        out.append(f'<path d="{d}" fill="none" stroke="{ac}" stroke-width="{sw}" stroke-linejoin="round"/>')
+    else:
+        out.append(f'<path d="M{bx+700} {y+bh-40:.0f} L{bx+620} {y+bh+380:.0f} L{bx+1150} {y+bh-40:.0f}Z" fill="{ac}"/>')
+        out.append(rect(bx, y, bw_, bh, ac, 160))
+        out.append(rect(bx + 50, y + 50, bw_ - 100, bh - 100, bg, 120))
+        out.append(f'<path d="M{bx+745} {y+bh-60:.0f} L{bx+680} {y+bh+250:.0f} L{bx+1060} {y+bh-60:.0f}Z" fill="{bg}"/>')
     out += o; y = y + bh + 480
     if s.get('post'):
         o, y, _ = block('anton', s['post'], y, ac, maxsize=900, maxlines=2, upper=True, align='center'); out += o
