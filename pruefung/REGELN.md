@@ -18,6 +18,9 @@
 - Hoodie: Gelato legt jede Datei auf ein Quadrat und streckt sie. Sichtbar ist nur der Mittelstreifen. Datei 3600x3600, Inhalt nur in x 345..3255 und y 67..3510. Dateien liegen in hq/.
 - Stofftasche: 3600x3600, Inhalt 3420, mittig. Dateien in ht/.
 - Trinkflasche: 2610x3141, Inhalt x 200..1100, y 100..2900. Dateien in flasche8/.
+- T-Shirt: 4500x5400, Inhalt 4100 breit und bis 4700 hoch, mittig, oben ab y 40. Dateien in ts/ (gen_ts.py).
+- Übrige Taschen und Hoodies (Statement, Kunst, Kunst-Meme): rest/ (gen_rest.py).
+- Jason hat am 29.12.2026 gesagt: Größer setzen selbstständig machen, ohne Vorschau. Stil (Schrift, Farben, Bild) dabei behalten.
 - Farben hell: Rot 214,64,38 und Schwarz 20,20,20. Dunkel (Dark Heather, Maroon, Forest Green, Navy, Black): Gelb 255,190,40 und Weiß 245,245,240. Schrift Anton.
 
 ## Werkzeuge
@@ -26,3 +29,5 @@ load.py (Hauptbilder laden), measure.py (Druck messen), flag.py (Auffällige + K
 ## Offene Befunde 29.12.2026
 befund_2026-12-29.json (Shopify-ID -> Grund). Dazu von Hand gesehen: Hunde-Halstuch "Ich war's nicht" oben angeschnitten; Thermobecher und Kochschürzen (je 3) sehr klein; Mütze "Kalt" schlecht lesbar (grau auf rot); Kindershirt "Bauchweh hilft gegen Schule" ohne Bild; Hoodie "Aus. Ganz sicher aus" Forest Green mit altem Motiv.
 Bewusst so lassen: T-Shirt 16034925773140 (Platzhalter-Witz ohne Bild) und Gelato-Entwurf Kalender e323ca2f.
+
+Bewusst nicht geändert: T-Shirt "Dein eigenes Foto" (16082969067860, Kunde lädt Foto hoch) und die 12 gemeldeten Tassen (Druck füllt die sichtbare Vorderseite in der Breite schon).
