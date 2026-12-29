@@ -1,0 +1,28 @@
+# Halbernst: Regeln für Druckgröße und Zentrierung
+
+## Soll-Werte (gemessen am 2048er Gelato-Bild, Anteil der Bildbreite/-höhe)
+| Produkt | volle Breite | volle Höhe | Mitte x |
+|---|---|---|---|
+| T-Shirt | 0.31 | 0.38 | 0.496 |
+| Kindershirt | 0.30 | 0.345 | 0.498 |
+| Hoodie | 0.265 | 0.316 | 0.517 |
+| Stofftasche | 0.297 | 0.297 | 0.499 |
+| Trinkflasche | 0.092 | 0.311 | 0.513 |
+| Tasse | 0.42 | 0.336 | 0.529 |
+
+- klein: Breite UND Höhe unter 88 % vom Soll. flach: Fläche unter 35 % und Höhe unter 40 % vom Soll. schief: Mitte mehr als 0.012 daneben.
+- abgeschnitten: Hoodie-Breite über 0.273 (Druck stößt an den Rand des Druckfensters). Immer auch ansehen: angeschnittene Buchstaben oben, unten, links, rechts.
+- Druck ist fast so groß wie die Druckfläche (Wunsch von Jason). Vergleich Druckereien: Full Front meist 10 bis 12 Zoll breit, etwa 2 bis 4 Zoll unter dem Kragen, mittig (Vistaprint, Rush Order Tees, Gelato, Printful).
+
+## Druckdateien
+- Hoodie: Gelato legt jede Datei auf ein Quadrat und streckt sie. Sichtbar ist nur der Mittelstreifen. Datei 3600x3600, Inhalt nur in x 345..3255 und y 67..3510. Dateien liegen in hq/.
+- Stofftasche: 3600x3600, Inhalt 3420, mittig. Dateien in ht/.
+- Trinkflasche: 2610x3141, Inhalt x 200..1100, y 100..2900. Dateien in flasche8/.
+- Farben hell: Rot 214,64,38 und Schwarz 20,20,20. Dunkel (Dark Heather, Maroon, Forest Green, Navy, Black): Gelb 255,190,40 und Weiß 245,245,240. Schrift Anton.
+
+## Werkzeuge
+load.py (Hauptbilder laden), measure.py (Druck messen), flag.py (Auffällige + Kontaktbögen). Pfade darin anpassen. sq.py, gen_ht.py, gen_hp.py, hp.py setzen Sprüche neu. tclose.py macht Taschen-Nahaufnahmen.
+
+## Offene Befunde 29.12.2026
+befund_2026-12-29.json (Shopify-ID -> Grund). Dazu von Hand gesehen: Hunde-Halstuch "Ich war's nicht" oben angeschnitten; Thermobecher und Kochschürzen (je 3) sehr klein; Mütze "Kalt" schlecht lesbar (grau auf rot); Kindershirt "Bauchweh hilft gegen Schule" ohne Bild; Hoodie "Aus. Ganz sicher aus" Forest Green mit altem Motiv.
+Bewusst so lassen: T-Shirt 16034925773140 (Platzhalter-Witz ohne Bild) und Gelato-Entwurf Kalender e323ca2f.
