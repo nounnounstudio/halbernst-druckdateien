@@ -31,3 +31,6 @@ befund_2026-12-29.json (Shopify-ID -> Grund). Dazu von Hand gesehen: Hunde-Halst
 Bewusst so lassen: T-Shirt 16034925773140 (Platzhalter-Witz ohne Bild) und Gelato-Entwurf Kalender e323ca2f.
 
 Bewusst nicht geändert: T-Shirt "Dein eigenes Foto" (16082969067860, Kunde lädt Foto hoch) und die 12 gemeldeten Tassen (Druck füllt die sichtbare Vorderseite in der Breite schon).
+
+## Alte Galeriebilder bei Hoodies (gefunden 29.12.2026, 17:55)
+Gelato lässt nach einem Design-Update alte Bilder ohne Variante in der Galerie stehen (64 Hoodies, etwa 570 Bilder mit altem kleinem Motiv, dazu einige vom ersten Lauf mit abgeschnittenem Druck). Erst wenn ALLE Gelato-Läufe fertig sind: Bilder ohne Variantenzuordnung (nicht Bild 1) per fileUpdate referencesToRemove vom Produkt lösen, Dateien nicht löschen.
