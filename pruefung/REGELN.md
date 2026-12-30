@@ -45,8 +45,9 @@ Gelato lässt nach einem Design-Update alte Bilder ohne Variante in der Galerie 
 
 ## Stand 30.12.2026
 - Fertig und geprüft: 86 Spruch-Hoodies, 90 Spruch-Taschen, 84 T-Shirts. Alte und abgeschnittene Galeriebilder (1.657) sind von den Hoodies/T-Shirts gelöst, nicht gelöscht.
-- Offen: letzter Gelato-Durchgang mit 63 Produkten (36 Taschen, 21 Hoodies aus rest/, 6 T-Shirts mit *2.png-Dateien: 16078754742612, 16031219679572, 16034885271892, 16041037136212, 16032485704020, 16033103937876). Danach Nahaufnahmen der 36 Taschen und deren alte Bilder lösen.
+- Offen: letzter Gelato-Durchgang mit 67 Produkten (36 Taschen, 21 Hoodies aus rest/, 2 Hoodies mit Gedankenstrich im Titel: rest/16027152744788_* und rest/16027158118740_*, nicht in hb_rest3_csv, Zeilen aus hb_ht_rows oder neuem Export; T-Shirts Delfin 16031652675924 und Montag 16031595528532, nur dunkel mit *_dunkel2.png; dazu 6 T-Shirts mit *2.png-Dateien: 16078754742612, 16031219679572, 16034885271892, 16041037136212, 16032485704020, 16033103937876). Danach Nahaufnahmen der 36 Taschen und deren alte Bilder lösen.
 - Auf dunkler Ware kein fast schwarzer Flächentext (z. B. 20,20,20), auch nicht auf weißer Karte: Das Gelato-Bild zeigt ihn weiß. Stattdessen helle Schrift direkt auf den Stoff.
 - Auf dunkler Ware Überschriften gelb (255,190,40), nicht rot.
 - Alle Zeilen mittig; nur Designs mit Balken links bleiben linksbündig.
 - Bilder ohne Variante bei T-Shirts können neue Zweitansichten sein: nicht pauschal lösen. Prüfen mit det.py und dup.py.
+- Noch zu tun: T-Shirts „Acht Arme“ und „Kopf hoch“ auf dunklen Farben (rote Schrift, dunkle Zeichnung).
