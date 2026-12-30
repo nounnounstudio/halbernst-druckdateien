@@ -26,7 +26,15 @@
 ## Werkzeuge
 load.py (Hauptbilder laden), measure.py (Druck messen), flag.py (Auffällige + Kontaktbögen). Pfade darin anpassen. sq.py, gen_ht.py, gen_hp.py, hp.py setzen Sprüche neu. tclose.py macht Taschen-Nahaufnahmen.
 
-## Offene Befunde 29.12.2026
+## Offene Befunde 30.12.2026
+1162 aktive Produkte geprüft (1103 gemessen, Rest nur mit den Augen). befund_2026-12-30.json (Shopify-ID -> Grund). Seit 29.12. sind 100 Auffällige erledigt, kein Produkt ist bei der Messung neu dazugekommen.
+1. 21 Hoodies und 36 Stofftaschen (Statement, Kunst, Kunst-Meme, dazu Butter und Lieblingsonkel) sind im Shop noch klein. Dateien liegen fertig in rest/, noch nicht über Gelato eingespielt. Wartet auf Jasons Freigabe (Vorher/Nachher vom 30.12. gezeigt).
+2. Hoodies "50 – Ein halbes Jahrhundert" (16027152744788) und "Im Ruhestand" (16027158118740) haben noch das alte kleine Motiv und keine Datei in hq/. flag.py meldet sie nicht (Breite knapp über 88 %), deshalb immer mit ansehen.
+3. Dunkle Shirts: "Montag" und "Delfin" (blaue Linien kaum sichtbar), "Acht Arme" und "Kopf hoch" (rote Schrift, dunkle Zeichnung schlecht lesbar). Weitere Kunst-Shirts auf dunkel noch prüfen.
+4. Alte Galeriebilder bei Hoodies sind weiter da (siehe unten, bestätigt an 16033523269972).
+5. Hoodie "Aus. Ganz sicher aus" Forest Green ist erledigt.
+
+## Befunde 29.12.2026
 befund_2026-12-29.json (Shopify-ID -> Grund). Dazu von Hand gesehen: Hunde-Halstuch "Ich war's nicht" oben angeschnitten; Thermobecher und Kochschürzen (je 3) sehr klein; Mütze "Kalt" schlecht lesbar (grau auf rot); Kindershirt "Bauchweh hilft gegen Schule" ohne Bild; Hoodie "Aus. Ganz sicher aus" Forest Green mit altem Motiv.
 Bewusst so lassen: T-Shirt 16034925773140 (Platzhalter-Witz ohne Bild) und Gelato-Entwurf Kalender e323ca2f.
 
