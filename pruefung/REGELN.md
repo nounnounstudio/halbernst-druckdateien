@@ -45,7 +45,8 @@ Gelato lässt nach einem Design-Update alte Bilder ohne Variante in der Galerie 
 
 ## Stand 30.12.2026
 - Fertig und geprüft: 86 Spruch-Hoodies, 90 Spruch-Taschen, 84 T-Shirts. Alte und abgeschnittene Galeriebilder (1.657) sind von den Hoodies/T-Shirts gelöst, nicht gelöscht.
-- Letzter Gelato-Durchgang (67 + 2 Produkte): 62 fertig und geprüft, alle 36 Taschen mit Nahaufnahme an 2. Stelle. Offen: Hoodies Wir-wenn-der-Besuch, Im Ruhestand, Lieblingsonkel, Der erste Schluck Montag; T-Shirts Delfin, Acht Arme, Kopf hoch.
+- Letzter Gelato-Durchgang (69 Produkte): 67 fertig und geprüft, alle 36 Taschen mit Nahaufnahme an 2. Stelle. Offen: Hoodie „Wir, wenn der Besuch“ (16081456791892), T-Shirt „Acht Arme“ (16041654583636).
+- Zeigt Gelato weniger Aufgaben als Produkte: Details des Laufs öffnen, „Download skipped rows“ nennt den Grund. „neither a design nor a print file“ heißt: Diese Variante hat bei Gelato keine Druckdatei, eine Bestellung wäre nicht druckbar. Lösung: Produkt öffnen, Hochladen-Symbol der Variante, Druckdatei hochladen, Connect, Skip mockup. Danach das Produkt neu durchlaufen lassen (Fall: „Wir, wenn der Besuch“, Weinrot M und L, behoben 31.12.).
 - Auf dunkler Ware kein fast schwarzer Flächentext (z. B. 20,20,20), auch nicht auf weißer Karte: Das Gelato-Bild zeigt ihn weiß. Stattdessen helle Schrift direkt auf den Stoff.
 - Auf dunkler Ware Überschriften gelb (255,190,40), nicht rot.
 - Alle Zeilen mittig; nur Designs mit Balken links bleiben linksbündig.
