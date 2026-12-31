@@ -58,3 +58,11 @@ Gelato lässt nach einem Design-Update alte Bilder ohne Variante in der Galerie 
 - Alle Zeilen mittig; nur Designs mit Balken links bleiben linksbündig.
 - Bilder ohne Variante bei T-Shirts können neue Zweitansichten sein: nicht pauschal lösen. Prüfen mit det.py und dup.py.
 - „Acht Arme“ und „Kopf hoch“ sind auf dunklen Farben erledigt (31.12.).
+
+## Stand 31.12.2026, 13:55 Uhr (Jason hat Ja gesagt zu: Kindershirt Bauchweh, Becher, Schürzen, Halstuch, Mütze Kalt, rote Überschriften gelb)
+- Fertig und angesehen: Kindershirt Bauchweh (40 Varianten mit Gelato verbunden, 9 Bilder), 3 Thermobecher, 3 Kochschürzen, Mütze Kalt (gelb, im Editor eingesetzt, Sammel-Update hängt bei Stickerei), Tasse „Ich gehe“ (samt Nahaufnahme).
+- Läuft: Gelato f503cb89 (66 Kunst-T-Shirts dunkel, Dateien ts/pd2/, gelb.py, dazu 3 Halstücher klein/hal*c.png). Danach neue Bilder ansehen und alte Bilder ohne Variante lösen.
+- Druckflächen: Thermobecher 1640x2500 (Vorderseite im Bild x 40..960), Schürze 3000x3000, Halstuch 1890x2480 (Text erst ab y 600), Mütze 1500x531.
+- Produkte neu verbinden: „Connect products via file“ mit Shopify-Nummern (csv/bauchweh_verbinden.csv als Vorlage). Bilder danach über „Edit mockups“ und „Publish to Store“.
+- 1.294 zu 1.161 Produkte bei Gelato: Der Unterschied sind nie veröffentlichte Doppel („not published yet“), im Shop nicht sichtbar. Nicht löschen ohne Jasons Ja.
+- Noch offen, auf Jasons Ja warten: 8 Kunst-Meme-T-Shirts mit blasser Karte, 39 Zahlen-Shirts, 49 linksbündige Shirts, 6 Statement-T-Shirts und 2 Taschen klein, Komma bei „Hast du schon gegessen?, Oma“.
