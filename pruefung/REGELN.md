@@ -65,4 +65,5 @@ Gelato lässt nach einem Design-Update alte Bilder ohne Variante in der Galerie 
 - Druckflächen: Thermobecher 1640x2500 (Vorderseite im Bild x 40..960), Schürze 3000x3000, Halstuch 1890x2480 (Text erst ab y 600), Mütze 1500x531.
 - Produkte neu verbinden: „Connect products via file“ mit Shopify-Nummern (csv/bauchweh_verbinden.csv als Vorlage). Bilder danach über „Edit mockups“ und „Publish to Store“.
 - 1.294 zu 1.161 Produkte bei Gelato: Der Unterschied sind nie veröffentlichte Doppel („not published yet“), im Shop nicht sichtbar. Nicht löschen ohne Jasons Ja.
-- Noch offen, auf Jasons Ja warten: 8 Kunst-Meme-T-Shirts mit blasser Karte, 39 Zahlen-Shirts, 49 linksbündige Shirts, 6 Statement-T-Shirts und 2 Taschen klein, Komma bei „Hast du schon gegessen?, Oma“.
+- FREIGEGEBEN von Jason in der anderen Sitzung (31.12.), Dateien fertig in f3112/ (58 Produkte), wird nach Lauf f503cb89 von der Sitzung mit f3112/ gestartet, nicht doppelt machen: Kunst-Meme, Zahlen-Shirts, Statement, Komma. Nur die 49 linksbündigen Shirts warten noch auf ein Ja.
+- Alte Notiz dazu: 8 Kunst-Meme-T-Shirts mit blasser Karte, 39 Zahlen-Shirts, 49 linksbündige Shirts, 6 Statement-T-Shirts und 2 Taschen klein, Komma bei „Hast du schon gegessen?, Oma“.
