@@ -37,3 +37,15 @@ s=Image.new('RGB',(1700,760),'gray');d=ImageDraw.Draw(s)
 for k,(n,c) in enumerate([('the1','white'),('the2','white'),('the3','white'),('koch1','black'),('koch2','black'),('koch3','black'),('hal1','black'),('hal2','black'),('hal3','black'),('mue1',(180,0,50))]):
     i=Image.open(O+n+'.png');i.thumbnail((330,375));xx,yy=k%5*340,k//5*380;s.paste(c,(xx,yy,xx+i.width,yy+i.height));s.paste(i,(xx,yy),i)
 s.save('/home/claude/fl/b.png')
+src=Image.open('/tmp/t072.png').convert('RGBA');W,H=src.size;print(W,H,src.getchannel('A').getbbox())
+FB=ImageFont.truetype('/home/claude/fl/ArchivoBlack-Regular.ttf',900)
+def inkb(t,c):
+    global FA
+    a=FA;FA=FB;r=ink(t,c);FA=a;return r
+w=round(W*.345);parts=[ink('ICH GEHE.',(214,64,38)),inkb('DIE KAFFEE-',SW),inkb('MASCHINE BLEIBT.',SW),inkb('VIEL GLÜCK.',SW)]
+parts=[p.resize((w,round(p.height*w/p.width)),Image.LANCZOS) for p in parts];g=round(H*.03);tot=sum(p.height for p in parts)+g*3;s=min(1,H*.80/tot)
+b=Image.new('RGBA',(w,tot));y=0
+for p in parts: b.alpha_composite(p,(0,y));y+=p.height+g
+b=b.resize((round(w*s),round(tot*s)),Image.LANCZOS);im=Image.new('RGBA',(W,H))
+for cx in (.2386,.764): im.alpha_composite(b,(round(W*cx-b.width/2),(H-b.height)//2))
+im.save(O+'ta072.png');q=Image.new('RGB',im.size,'white');q.paste(im,(0,0),im);q.thumbnail((900,500));q.save('/home/claude/fl/m1.png');print(s)
