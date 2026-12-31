@@ -26,13 +26,18 @@
 ## Werkzeuge
 load.py (Hauptbilder laden), measure.py (Druck messen), flag.py (Auffällige + Kontaktbögen). Pfade darin anpassen. sq.py, gen_ht.py, gen_hp.py, hp.py setzen Sprüche neu. tclose.py macht Taschen-Nahaufnahmen.
 
-## Offene Befunde 30.12.2026
-1162 aktive Produkte geprüft (1103 gemessen, Rest nur mit den Augen). befund_2026-12-30.json (Shopify-ID -> Grund). Seit 29.12. sind 100 Auffällige erledigt, kein Produkt ist bei der Messung neu dazugekommen.
-1. 21 Hoodies und 36 Stofftaschen (Statement, Kunst, Kunst-Meme, dazu Butter und Lieblingsonkel) sind im Shop noch klein. Dateien liegen fertig in rest/, noch nicht über Gelato eingespielt. Wartet auf Jasons Freigabe (Vorher/Nachher vom 30.12. gezeigt).
-2. Hoodies "50 – Ein halbes Jahrhundert" (16027152744788) und "Im Ruhestand" (16027158118740) haben noch das alte kleine Motiv und keine Datei in hq/. flag.py meldet sie nicht (Breite knapp über 88 %), deshalb immer mit ansehen.
-3. Dunkle Shirts: "Montag" und "Delfin" (blaue Linien kaum sichtbar), "Acht Arme" und "Kopf hoch" (rote Schrift, dunkle Zeichnung schlecht lesbar). Weitere Kunst-Shirts auf dunkel noch prüfen.
-4. Alte Galeriebilder bei Hoodies sind weiter da (siehe unten, bestätigt an 16033523269972).
-5. Hoodie "Aus. Ganz sicher aus" Forest Green ist erledigt.
+## Offene Befunde 31.12.2026
+1162 aktive Produkte geprüft: Hauptbilder alle geladen und alle auf Kontaktbögen angesehen, 1103 gemessen, dazu dunkle Farbbilder von 109 Hoodies und 116 T-Shirts. 981 in Ordnung, 181 mit Befund (befund_2026-12-31.json). Bei 409 Produkten (109 Hoodies, 300 T-Shirts) hat jede der ersten 60 Varianten ein Bild. Alles unten wartet auf Jasons Freigabe, Entwurf: Vorher_Nachher_2026-12-31.png.
+1. Abgeschnitten: Tasse "Ich gehe. Die Kaffeemaschine bleibt" (16026388332884, D und E am Rand angeschnitten) und Hunde-Halstuch "Ich war's nicht" (16035670786388, oben). Keine freigegebene Datei vorhanden.
+2. Kunst-T-Shirts auf dunkel: 64 haben noch die rote Überschrift statt gelb. Bei 3 ist die Zeichnung kaum sichtbar (Glückskäfer, Kraut und Rüben, Nicht dick), wie "Acht Arme" aufhellen.
+3. Kunst-Meme-T-Shirts auf dunkel: 8 haben noch die weiße Karte mit blasser Schrift. Vorbild ist "Paketbote" (memecard.py).
+4. 39 Zahlen-Shirts (33 T-Shirts, 6 Kindershirts): große Zahl steht links, rechts ist leer. Weitere 49 Shirts haben linksbündige Zeilen ohne Balken (left.py findet sie, auch Wörterbuch- und Merch-Designs, dort mit Jason klären). measure.py sieht das nicht, weil die Gesamtbreite stimmt.
+5. 6 Statement-T-Shirts noch klein und tief: Monstera, Soft Life, Hundemama, Croissant, Romantisiere, Delulu. Dazu 2 Taschen: Romantisiere, Slay.
+6. "Hast du schon gegessen?, Oma" hat ein Komma nach dem Fragezeichen (Hoodie, Tasche, Flasche). Der Fehler steckt auch in den Dateien in hq/ und ht/, deshalb nicht erneut einspielen.
+7. Weiter offen: Thermobecher und Kochschürzen (je 3) sehr klein, Mütze "Kalt" schlecht lesbar, Kindershirt "Bauchweh hilft gegen Schule" ohne Hauptbild.
+Erledigt seit 30.12.: Statement-, Kunst- und Meme-Hoodies und fast alle Taschen groß, Hoodies "50" und "Im Ruhestand" neu.
+
+Werkzeuge neu: left.py (linksbündige Shirts), mug.py (Tassen groß ansehen, Rand prüfen), vorher_nachher.py (Vergleichsbild). load.py: Pfad der Ergebnisdateien anpassen, Shopify-Abfrage per ID-Bereich geht in 3 Abfragen.
 
 ## Befunde 29.12.2026
 befund_2026-12-29.json (Shopify-ID -> Grund). Dazu von Hand gesehen: Hunde-Halstuch "Ich war's nicht" oben angeschnitten; Thermobecher und Kochschürzen (je 3) sehr klein; Mütze "Kalt" schlecht lesbar (grau auf rot); Kindershirt "Bauchweh hilft gegen Schule" ohne Bild; Hoodie "Aus. Ganz sicher aus" Forest Green mit altem Motiv.
