@@ -61,7 +61,7 @@ Gelato lässt nach einem Design-Update alte Bilder ohne Variante in der Galerie 
 
 ## Stand 31.12.2026, 13:55 Uhr (Jason hat Ja gesagt zu: Kindershirt Bauchweh, Becher, Schürzen, Halstuch, Mütze Kalt, rote Überschriften gelb)
 - Fertig und angesehen: Kindershirt Bauchweh (40 Varianten mit Gelato verbunden, 9 Bilder), 3 Thermobecher, 3 Kochschürzen, Mütze Kalt (gelb, im Editor eingesetzt, Sammel-Update hängt bei Stickerei), Tasse „Ich gehe“ (samt Nahaufnahme).
-- Zwischenstand 18:35 Uhr: f503cb89 bei 46 von 69 (läuft langsam, Ende etwa 22 Uhr). 3 Halstücher und 43 T-Shirts live und angesehen, in Ordnung. Gelato entfernt die alten dunklen Bilder dabei selbst.
+- Zwischenstand 22:15 Uhr: f503cb89 bei 51 von 69 (sehr langsam, noch NICHT fertig; Gelato im Browser abgemeldet, Jason muss sich anmelden). 3 Halstücher und 48 T-Shirts live und angesehen, in Ordnung. Gelato entfernt die alten dunklen Bilder dabei selbst.
 - Läuft: Gelato f503cb89 (66 Kunst-T-Shirts dunkel, Dateien ts/pd2/, gelb.py, dazu 3 Halstücher klein/hal*c.png). Danach neue Bilder ansehen und alte Bilder ohne Variante lösen.
 - Druckflächen: Thermobecher 1640x2500 (Vorderseite im Bild x 40..960), Schürze 3000x3000, Halstuch 1890x2480 (Text erst ab y 600), Mütze 1500x531.
 - Produkte neu verbinden: „Connect products via file“ mit Shopify-Nummern (csv/bauchweh_verbinden.csv als Vorlage). Bilder danach über „Edit mockups“ und „Publish to Store“.
