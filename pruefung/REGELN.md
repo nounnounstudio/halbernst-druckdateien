@@ -27,6 +27,7 @@
 load.py (Hauptbilder laden), measure.py (Druck messen), flag.py (Auffällige + Kontaktbögen). Pfade darin anpassen. sq.py, gen_ht.py, gen_hp.py, hp.py setzen Sprüche neu. tclose.py macht Taschen-Nahaufnahmen.
 
 ## Offene Befunde 31.12.2026
+**In Arbeit (31.12., 13:15):** Jason hat Punkt 1 bis 6 freigegeben. Zwei Sitzungen arbeiten parallel. Punkt 1, 2 und 7 (ts/pd2, klein/) laufen in der anderen Sitzung. Punkt 3 bis 6 (58 Produkte, Dateien und map.json in f3112/) spielt die Sitzung mit f3112/ ein, sobald der laufende Gelato-Lauf fertig ist. Bitte nicht doppelt machen.
 1162 aktive Produkte geprüft: Hauptbilder alle geladen und alle auf Kontaktbögen angesehen, 1103 gemessen, dazu dunkle Farbbilder von 109 Hoodies und 116 T-Shirts. 981 in Ordnung, 181 mit Befund (befund_2026-12-31.json). Bei 409 Produkten (109 Hoodies, 300 T-Shirts) hat jede der ersten 60 Varianten ein Bild. Alles unten wartet auf Jasons Freigabe, Entwurf: Vorher_Nachher_2026-12-31.png.
 1. Abgeschnitten: Tasse "Ich gehe. Die Kaffeemaschine bleibt" (16026388332884, D und E am Rand angeschnitten) und Hunde-Halstuch "Ich war's nicht" (16035670786388, oben). Keine freigegebene Datei vorhanden.
 2. Kunst-T-Shirts auf dunkel: 64 haben noch die rote Überschrift statt gelb. Bei 3 ist die Zeichnung kaum sichtbar (Glückskäfer, Kraut und Rüben, Nicht dick), wie "Acht Arme" aufhellen.
