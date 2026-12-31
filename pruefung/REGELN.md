@@ -35,7 +35,7 @@ load.py (Hauptbilder laden), measure.py (Druck messen), flag.py (Auffällige + K
 5. 6 Statement-T-Shirts noch klein und tief: Monstera, Soft Life, Hundemama, Croissant, Romantisiere, Delulu. Dazu 2 Taschen: Romantisiere, Slay.
 6. "Hast du schon gegessen?, Oma" hat ein Komma nach dem Fragezeichen (Hoodie, Tasche, Flasche). Der Fehler steckt auch in den Dateien in hq/ und ht/, deshalb nicht erneut einspielen.
 7. Weiter offen: Thermobecher und Kochschürzen (je 3) sehr klein, Mütze "Kalt" schlecht lesbar, Kindershirt "Bauchweh hilft gegen Schule" ohne Hauptbild.
-Erledigt seit 30.12.: Statement-, Kunst- und Meme-Hoodies und fast alle Taschen groß, Hoodies "50" und "Im Ruhestand" neu.
+Erledigt seit 30.12.: "Delfin" und "Montag" auf dunkel, Statement-, Kunst- und Meme-Hoodies und fast alle Taschen groß, Hoodies "50" und "Im Ruhestand" neu.
 
 Werkzeuge neu: left.py (linksbündige Shirts), mug.py (Tassen groß ansehen, Rand prüfen), vorher_nachher.py (Vergleichsbild). load.py: Pfad der Ergebnisdateien anpassen, Shopify-Abfrage per ID-Bereich geht in 3 Abfragen.
 
