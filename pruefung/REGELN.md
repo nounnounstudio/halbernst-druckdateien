@@ -26,6 +26,17 @@
 ## Werkzeuge
 load.py (Hauptbilder laden), measure.py (Druck messen), flag.py (Auffällige + Kontaktbögen). Pfade darin anpassen. sq.py, gen_ht.py, gen_hp.py, hp.py setzen Sprüche neu. tclose.py macht Taschen-Nahaufnahmen.
 
+## Offene Befunde 1.1.2027 (neuester Stand, gilt vor den älteren Abschnitten)
+1162 aktive Produkte: alle Hauptbilder geladen, 1103 gemessen, 110 auffällige und 210 weitere angesehen, alle 131 Tassen vergrößert, dunkle Farbbilder von 92 Produkten. 1065 in Ordnung, 97 offen (befund_2027-01-01.json). Keine neuen Fehler.
+Erledigt und im Shop gesehen: 59 von 64 roten Überschriften, 3 blasse Zeichnungen, Thermobecher, Schürzen, Halstuch, Mütze Kalt, Tasse "Ich gehe", Kindershirt Bauchweh.
+1. 5 Kunst-T-Shirts noch rot auf dunkel (Lauf f503cb89 unvollständig): Bin unterwegs 16041018687828, Einsamer Wolf 16041257042260, Müde seit 2009 16041690464596, Gelassen 16042292969812, Sturkopf 16084662681940.
+2. 58 freigegebene Produkte in f3112/ noch nicht eingespielt: 8 Kunst-Meme, 39 Zahlen-Shirts, 8 Statement, 3 Komma.
+3. Linksbündig: 34 Spruch-Shirts, Ja von Jason fehlt (Entwurf Vorher_Nachher_2027-01-01.png, vn_links.py). Vorschlag: 12 Wörterbuch-Designs, 2 Listen und Weihnachtsmodus bleiben links, daher nicht mehr als Befund gezählt.
+Gelato war am 1.1. um 9:45 Uhr im eingebauten Browser abgemeldet, Anmeldeanfrage lief ab. Der Stand des Laufs wurde deshalb nicht in Gelato geprüft und nichts eingespielt.
+Tassen: Schrift bis x 1034 (von 1400) ist nicht abgeschnitten, rechts bleibt ein schmaler weißer Rand.
+Reihum-Auswahl: 1.1. war sortierte ID-Liste ohne Auffällige, Start 1, Schritt 5. Nächstes Mal Start 2.
+Werkzeuge neu: load2.py (Shopify höchstens 100 je Abfrage, ID-Bereiche als Aliase p0 bis p13), dark.py (dunkle Variantenbilder, alte Bilder nach Datum finden; Variantenbild über media, nicht image). Pfade anpassen.
+
 ## Offene Befunde 31.12.2026
 **In Arbeit (31.12., 13:15):** Jason hat Punkt 1 bis 6 freigegeben. Zwei Sitzungen arbeiten parallel. Punkt 1, 2 und 7 (ts/pd2, klein/) laufen in der anderen Sitzung. Punkt 3 bis 6 (58 Produkte, Dateien und map.json in f3112/) spielt die Sitzung mit f3112/ ein, sobald der laufende Gelato-Lauf fertig ist. Bitte nicht doppelt machen.
 1162 aktive Produkte geprüft: Hauptbilder alle geladen und alle auf Kontaktbögen angesehen, 1103 gemessen, dazu dunkle Farbbilder von 109 Hoodies und 116 T-Shirts. 981 in Ordnung, 181 mit Befund (befund_2026-12-31.json). Bei 409 Produkten (109 Hoodies, 300 T-Shirts) hat jede der ersten 60 Varianten ein Bild. Alles unten wartet auf Jasons Freigabe, Entwurf: Vorher_Nachher_2026-12-31.png.
