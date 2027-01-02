@@ -15,6 +15,7 @@
 - Druck ist fast so groß wie die Druckfläche (Wunsch von Jason). Vergleich Druckereien: Full Front meist 10 bis 12 Zoll breit, etwa 2 bis 4 Zoll unter dem Kragen, mittig (Vistaprint, Rush Order Tees, Gelato, Printful).
 
 ## Druckdateien
+- DAUERREGEL (Jason, 2.1.2027): Linksbündige T-Shirts und Kindershirts selbstständig mittig setzen, ohne zu fragen. Mit gen_mitte.py nur die Zeilen verschieben, Größe, Schrift und Farbe bleiben. Ansehen, in mitte/ speichern, über Gelato einspielen, danach das echte Bild ansehen. Ausgenommen und links lassen: Wörterbuch-Designs, Listen, Weihnachtsmodus und Designs mit Balken links.
 - Hoodie: Gelato legt jede Datei auf ein Quadrat und streckt sie. Sichtbar ist nur der Mittelstreifen. Datei 3600x3600, Inhalt nur in x 345..3255 und y 67..3510. Dateien liegen in hq/.
 - Stofftasche: 3600x3600, Inhalt 3420, mittig. Dateien in ht/.
 - Trinkflasche: 2610x3141, Inhalt x 200..1100, y 100..2900. Dateien in flasche8/.
