@@ -26,7 +26,16 @@
 ## Werkzeuge
 load.py (Hauptbilder laden), measure.py (Druck messen), flag.py (Auffällige + Kontaktbögen). Pfade darin anpassen. sq.py, gen_ht.py, gen_hp.py, hp.py setzen Sprüche neu. tclose.py macht Taschen-Nahaufnahmen.
 
-## Offene Befunde 1.1.2027 (neuester Stand, gilt vor den älteren Abschnitten)
+## Offene Befunde 2.1.2027 (neuester Stand, gilt vor den älteren Abschnitten)
+1162 aktive Produkte: alle Hauptbilder geladen, 1103 gemessen, 110 auffällige und 210 weitere angesehen, dunkle Farbbilder von 24 Produkten (19 Stichprobe, dazu die 5 offenen). 1061 in Ordnung, 101 offen (befund_2027-01-02.json). Kein Hauptbild hat sich seit dem 1.1. geändert.
+Offen sind weiter Punkt 1 bis 3 vom 1.1. (5 Kunst-T-Shirts rot auf dunkel, 58 Produkte aus f3112/, 34 linksbündige Shirts).
+Neu: 4 weitere linksbündige T-Shirts, von left.py übersehen: Mecklenburg-Vorpommern "Schwer zu schreiben" 16030386848084, Ich schlafe nicht 16011993481556, Ich segle nicht 16027411972436, Gipfel erreicht 16025726583124. Entwurf: Vorher_Nachher_2027-01-02.png. Zusammen 38, Ja von Jason fehlt.
+Gelato war auch am 2.1. im eingebauten Browser abgemeldet, Anmeldeanfrage lief ab. Stand von Lauf f503cb89 unbekannt, nichts eingespielt.
+Tassen "vibe checken", "Jogginghosen-Tag", "nicht zickig" mit den T-Shirts verglichen: Buchstaben vollständig, nur durch die Rundung schmal.
+Reihum-Auswahl: 2.1. war Start 2, Schritt 5. Nächstes Mal Start 3.
+Werkzeuge neu: left2.py (teilt zusammengewachsene kleine Zeilen, sehr empfindlich, Treffer immer ansehen), sheets.py (Kontaktbögen und Reihum-Auswahl). Shopify-Abfrage: 24 ID-Bereiche in 4 Abfragen, drei Bereiche mit über 100 nachladen.
+
+## Offene Befunde 1.1.2027
 1162 aktive Produkte: alle Hauptbilder geladen, 1103 gemessen, 110 auffällige und 210 weitere angesehen, alle 131 Tassen vergrößert, dunkle Farbbilder von 92 Produkten. 1065 in Ordnung, 97 offen (befund_2027-01-01.json). Keine neuen Fehler.
 Erledigt und im Shop gesehen: 59 von 64 roten Überschriften, 3 blasse Zeichnungen, Thermobecher, Schürzen, Halstuch, Mütze Kalt, Tasse "Ich gehe", Kindershirt Bauchweh.
 1. 5 Kunst-T-Shirts noch rot auf dunkel (Lauf f503cb89 unvollständig): Bin unterwegs 16041018687828, Einsamer Wolf 16041257042260, Müde seit 2009 16041690464596, Gelassen 16042292969812, Sturkopf 16084662681940.
