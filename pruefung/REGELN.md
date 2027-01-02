@@ -28,12 +28,14 @@
 load.py (Hauptbilder laden), measure.py (Druck messen), flag.py (Auffällige + Kontaktbögen). Pfade darin anpassen. sq.py, gen_ht.py, gen_hp.py, hp.py setzen Sprüche neu. tclose.py macht Taschen-Nahaufnahmen.
 
 ## Offene Befunde 2.1.2027 (neuester Stand, gilt vor den älteren Abschnitten)
-1162 aktive Produkte: alle Hauptbilder geladen, 1103 gemessen, 110 auffällige und 210 weitere angesehen, dunkle Farbbilder von 24 Produkten (19 Stichprobe, dazu die 5 offenen). 1061 in Ordnung, 101 offen (befund_2027-01-02.json). Kein Hauptbild hat sich seit dem 1.1. geändert.
-Offen sind weiter Punkt 1 bis 3 vom 1.1. (5 Kunst-T-Shirts rot auf dunkel, 58 Produkte aus f3112/, 34 linksbündige Shirts).
+1162 aktive Produkte: alle Hauptbilder geladen, 1103 gemessen, 110 auffällige und 210 weitere angesehen, dunkle Farbbilder von 24 Produkten (19 Stichprobe, dazu die 5 offenen). 1061 in Ordnung, 101 waren offen (am selben Tag behoben). Kein Hauptbild hat sich seit dem 1.1. geändert.
+Alles aus Punkt 1 bis 3 vom 1.1. ist erledigt (5 Kunst-T-Shirts rot auf dunkel, 58 Produkte aus f3112/, 34 linksbündige Shirts).
 Neu: 4 weitere linksbündige T-Shirts, von left.py übersehen: Mecklenburg-Vorpommern "Schwer zu schreiben" 16030386848084, Ich schlafe nicht 16011993481556, Ich segle nicht 16027411972436, Gipfel erreicht 16025726583124. Entwurf: Vorher_Nachher_2027-01-02.png. Zusammen 38.
 FREIGEGEBEN von Jason am 2.1.2027: alle 38 linksbündigen Shirts mittig. Druckdateien fertig und angesehen in mitte/ (hell und dunkel, mitte/map.json nach Produkttitel, gen_mitte.py). Nur die Zeilen sind verschoben, Größe, Schrift und Farbe bleiben. Im Lauf ad9f2824, siehe unten. Hell: White, Ash, Natural, Light Blue, Sport Grey. Dunkel: Dark Heather, Maroon, Forest Green, Navy, Black.
-LÄUFT seit 2.1. 12:29 Uhr: Gelato-Lauf ad9f2824 mit allen 101 offenen Produkten (5 Kunst-T-Shirts dunkel, 58 aus f3112/, 38 aus mitte/), 6021 Varianten, CSV in localStorage hb_jan2_csv. Nicht doppelt starten, nicht abbrechen. Der alte Lauf f503cb89 endete mit 64 von 69 (Failed), die 5 fehlenden sind hier drin. Danach: gescheiterte Produkte einzeln neu, neue Bilder im Shop ansehen, alte Bilder prüfen.
-Stand 2.1. 16:57 Uhr: 82 von 101 fertig, im Shop hell und dunkel angesehen, alle in Ordnung. Noch offen (19): 16080518086996, 16082946457940, 16082984010068, 16083145458004, 16078690615636, 16078928445780, 15989443232084, 16012638650708, 16025726583124, 16026064355668, 16026511966548, 16026762936660, 16027006402900, 16027843592532, 16028770074964, 16029400039764, 16030386848084, 16032488980820, 16041690464596. Nachkontrolle: nach2.py.
+ERLEDIGT: Gelato-Lauf ad9f2824 am 2.1. mit 101 von 101 fertig (5 Kunst-T-Shirts, 58 aus f3112/, 38 aus mitte/). Alle 6424 Varianten haben ein Bild, alle geänderten Varianten das neue, alle 101 Produkte im Shop angesehen und in Ordnung. befund_2027-01-02.json ist leer.
+OFFEN, wartet auf Jasons Ja: 138 alte Galeriebilder ohne Variante bei 9 Produkten (alte_bilder_2027-01-02.json) vom Produkt lösen, nicht löschen. Dazu Oma-Spruch: Nahaufnahme Tasche 76552269201748, Nahaufnahme Flasche 76547280929108 und Infokarte Flasche 75923888243028 zeigen noch das Komma.
+Die je 1 Zusatzbild bei Kunst-Memes und Kunst-T-Shirts (weiß, zweite Ansicht) ist richtig und bleibt.
+Nachkontrolle: nach2.py.
 Export der Varianten: „Export CSV“ kommt per Mail (Link 24 Stunden gültig), im Gelato-Tab per fetch lesen, die Shell erreicht den Server nicht.
 Tassen "vibe checken", "Jogginghosen-Tag", "nicht zickig" mit den T-Shirts verglichen: Buchstaben vollständig, nur durch die Rundung schmal.
 Reihum-Auswahl: 2.1. war Start 2, Schritt 5. Nächstes Mal Start 3.
