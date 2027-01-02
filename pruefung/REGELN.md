@@ -29,7 +29,9 @@ load.py (Hauptbilder laden), measure.py (Druck messen), flag.py (Auffällige + K
 ## Offene Befunde 2.1.2027 (neuester Stand, gilt vor den älteren Abschnitten)
 1162 aktive Produkte: alle Hauptbilder geladen, 1103 gemessen, 110 auffällige und 210 weitere angesehen, dunkle Farbbilder von 24 Produkten (19 Stichprobe, dazu die 5 offenen). 1061 in Ordnung, 101 offen (befund_2027-01-02.json). Kein Hauptbild hat sich seit dem 1.1. geändert.
 Offen sind weiter Punkt 1 bis 3 vom 1.1. (5 Kunst-T-Shirts rot auf dunkel, 58 Produkte aus f3112/, 34 linksbündige Shirts).
-Neu: 4 weitere linksbündige T-Shirts, von left.py übersehen: Mecklenburg-Vorpommern "Schwer zu schreiben" 16030386848084, Ich schlafe nicht 16011993481556, Ich segle nicht 16027411972436, Gipfel erreicht 16025726583124. Entwurf: Vorher_Nachher_2027-01-02.png. Zusammen 38, Ja von Jason fehlt.
+Neu: 4 weitere linksbündige T-Shirts, von left.py übersehen: Mecklenburg-Vorpommern "Schwer zu schreiben" 16030386848084, Ich schlafe nicht 16011993481556, Ich segle nicht 16027411972436, Gipfel erreicht 16025726583124. Entwurf: Vorher_Nachher_2027-01-02.png. Zusammen 38.
+FREIGEGEBEN von Jason am 2.1.2027: alle 38 linksbündigen Shirts mittig. Druckdateien fertig und angesehen in mitte/ (hell und dunkel, mitte/map.json nach Produkttitel, gen_mitte.py). Nur die Zeilen sind verschoben, Größe, Schrift und Farbe bleiben. NOCH NICHT in Gelato eingespielt. Hell: White, Ash, Natural, Light Blue, Sport Grey. Dunkel: Dark Heather, Maroon, Forest Green, Navy, Black.
+Reihenfolge, sobald Gelato angemeldet ist: Lauf f503cb89 prüfen, dann 5 Kunst-T-Shirts, 58 aus f3112/, 38 aus mitte/. Immer nur ein Lauf gleichzeitig.
 Gelato war auch am 2.1. im eingebauten Browser abgemeldet, Anmeldeanfrage lief ab. Stand von Lauf f503cb89 unbekannt, nichts eingespielt.
 Tassen "vibe checken", "Jogginghosen-Tag", "nicht zickig" mit den T-Shirts verglichen: Buchstaben vollständig, nur durch die Rundung schmal.
 Reihum-Auswahl: 2.1. war Start 2, Schritt 5. Nächstes Mal Start 3.
